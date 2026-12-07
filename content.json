@@ -1,0 +1,33 @@
+{
+  "site": "https://arcash3nka.github.io/arc-home/",
+  "tagline": "Understand first. Then write.",
+  "button": "See my work",
+
+  "stack_title": "Stack",
+  "stack": ["C++", "ncurses", "Python", "Linux", "Git"],
+
+  "projects": [
+    { "title": "Project one",   "text": "What it does, in one line", "link": "https://github.com/arcash3nka?tab=repositories" },
+    { "title": "Project two",   "text": "What it does",              "link": "https://github.com/arcash3nka?tab=repositories" },
+    { "title": "Project three", "text": "What it does",              "link": "https://github.com/arcash3nka?tab=repositories" }
+  ],
+
+  "all_projects": "All projects",
+  "all_projects_link": "https://github.com/arcash3nka?tab=repositories",
+
+  "education": {
+    "title": "ETU LETI",
+    "text": "Information Systems and Technologies",
+    "status": "Year {year}, semester {semester}",
+    "semester": 3,
+    "total": 8,
+    "link": "https://etu.ru/"
+  },
+
+  "all_certificates": "All certificates",
+  "certificates": [
+    { "title": "Certificate", "text": "Issuer, year", "link": "" },
+    { "title": "Certificate", "text": "Issuer, year", "link": "" },
+    { "title": "Certificate", "text": "Issuer, year", "link": "" }
+  ]
+}
