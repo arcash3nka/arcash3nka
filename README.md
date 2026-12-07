@@ -12,9 +12,9 @@
 <a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: C++, ncurses, Python, Linux, Git"></picture></a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
 <a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/project-1.svg" width="100%" alt="Mergeit MMORPG"></a>
-</p>
+</p> -->
 
 <!-- <p align="center">
 <a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/project-2.svg" width="50%" alt="Project two"></a><a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/project-3.svg" width="50%" alt="Project three"></a>
