@@ -1,33 +1,34 @@
 {
+  "$schema": "./content.schema.json",
+  "github": "arcash3nka",
   "site": "https://arcash3nka.github.io/arc-home/",
-  "tagline": "Understand first. Then write.",
-  "button": "See my work",
+  "sections": ["hero", "projects", "cases", "stack", "activity", "education", "links"],
 
-  "stack_title": "Stack",
-  "stack": ["C++", "ncurses", "Python", "Linux", "Git"],
+  "hero": { "tagline": "Understand first. Then write.", "button": "Open the site" },
 
   "projects": [
-    { "title": "Project one",   "text": "What it does, in one line", "link": "https://github.com/arcash3nka?tab=repositories" },
-    { "title": "Project two",   "text": "What it does",              "link": "https://github.com/arcash3nka?tab=repositories" },
-    { "title": "Project three", "text": "What it does",              "link": "https://github.com/arcash3nka?tab=repositories" }
+    { "id": "mergeit-mmo", "title": "MERGEIT-MMO", "line": "Turn-based strategy, C++17", "url": "https://github.com/arcash3nka/MERGEIT-MMO", "scene": "mmo" },
+    { "id": "wavconverter", "title": "WAVconverter", "line": "Any file to sound and back", "url": "https://github.com/arcash3nka/WAVconverter", "scene": "wav" },
+    { "id": "arc-fm", "title": "arc-fm", "line": "Terminal file manager", "url": "https://arcash3nka.github.io/arc-home/", "scene": "terminal" }
   ],
 
-  "all_projects": "All projects",
-  "all_projects_link": "https://github.com/arcash3nka?tab=repositories",
+  "cases": [],
 
-  "education": {
-    "title": "ETU LETI",
-    "text": "Information Systems and Technologies",
-    "status": "Year {year}, semester {semester}",
-    "semester": 3,
-    "total": 8,
-    "link": "https://etu.ru/"
-  },
+  "stack": [
+    { "title": "C++", "icon": "cpp" },
+    { "title": "ncurses", "icon": "terminal" },
+    { "title": "Binary", "icon": "binary" },
+    { "title": "Python", "icon": "python" },
+    { "title": "Git", "icon": "git" },
+    { "title": "Linux", "icon": "linux" }
+  ],
 
-  "all_certificates": "All certificates",
-  "certificates": [
-    { "title": "Certificate", "text": "Issuer, year", "link": "" },
-    { "title": "Certificate", "text": "Issuer, year", "link": "" },
-    { "title": "Certificate", "text": "Issuer, year", "link": "" }
+  "activity": { "caption": "it takes time to accelerate" },
+
+  "education": { "place": "ETU LETI", "program": "Information Systems and Technologies", "startYear": 2025, "semesters": 8, "url": "https://etu.ru/" },
+
+  "links": [
+    { "title": "Telegram", "icon": "telegram", "url": "https://t.me/arcash3nka" },
+    { "title": "All repositories", "icon": "github", "url": "https://github.com/arcash3nka?tab=repositories" }
   ]
 }

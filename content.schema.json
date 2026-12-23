@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Содержимое README",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["github", "site", "sections", "hero", "projects", "cases", "stack", "activity", "education", "links"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "github": { "type": "string", "pattern": "^[A-Za-z0-9-]+$", "description": "Логин на GitHub, по нему берётся активность" },
+    "site": { "type": "string", "pattern": "^https?://", "description": "Куда ведёт шапка" },
+    "sections": { "type": "array", "description": "Порядок блоков. Убери имя, и блок исчезнет", "items": { "type": "string", "pattern": "^[a-z-]+$" } },
+    "hero": {
+      "type": "object", "additionalProperties": false, "required": ["tagline", "button"],
+      "properties": { "tagline": { "type": "string" }, "button": { "type": "string" } }
+    },
+    "projects": { "type": "array", "description": "Пет-проекты", "items": { "$ref": "#/definitions/project" } },
+    "cases": { "type": "array", "description": "Реальные кейсы. Пустой список прячет блок", "items": { "$ref": "#/definitions/project" } },
+    "stack": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["title"],
+        "properties": { "title": { "type": "string" }, "icon": { "type": "string", "description": "Имя рисунка из src/lib/icons.mjs. Без него будет табличка с названием" } }
+      }
+    },
+    "activity": { "type": "object", "additionalProperties": false, "required": ["caption"], "properties": { "caption": { "type": "string" } } },
+    "education": {
+      "type": "object", "additionalProperties": false, "required": ["place", "program", "startYear", "semesters", "url"],
+      "properties": {
+        "place": { "type": "string" }, "program": { "type": "string" }, "url": { "type": "string", "pattern": "^https?://" },
+        "startYear": { "type": "integer", "description": "Год поступления. Номер семестра считается сам" }, "semesters": { "type": "integer" }
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["title", "icon", "url"],
+        "properties": { "title": { "type": "string" }, "icon": { "type": "string" }, "url": { "type": "string", "pattern": "^(https?://|mailto:)" } }
+      }
+    }
+  },
+  "definitions": {
+    "project": {
+      "type": "object", "additionalProperties": false, "required": ["id", "title", "line", "url"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Имя файла картинки, без повторов" },
+        "title": { "type": "string" },
+        "line": { "type": "string", "description": "Одна короткая строка под названием" },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "scene": { "type": "string", "description": "Имя файла из src/scenes. По умолчанию town" },
+        "art": { "type": "array", "items": { "type": "string" }, "description": "Пиксель-арт для сцены art, буквы это цвета из PALETTE" },
+        "shot": { "type": "string", "description": "Скриншот для сцены site, путь вида shots/name.png" },
+        "commits": { "type": "array", "items": { "type": "integer" }, "description": "Числа для сцены work, до 60" }
+      }
+    }
+  }
+}

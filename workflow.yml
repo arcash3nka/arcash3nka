@@ -1,0 +1,44 @@
+name: README
+
+on:
+  push:
+    branches: [main]
+    paths: ["content.json", "content.schema.json", "src/**", "art/**", "shots/**", "test/**", "package*.json", ".github/workflows/readme.yml"]
+  schedule:
+    - cron: "17 3 * * *" # каждый день: свежая активность и номер семестра
+  workflow_dispatch: # кнопка Run workflow во вкладке Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Обновить активность
+        run: npm run activity
+        continue-on-error: true # GitHub не ответил: остаются прошлые данные
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: npm run build
+      - run: npm test
+      - name: Сохранить, если что-то изменилось
+        run: |
+          git add -A README.md assets data
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update README"
+          git pull --rebase
+          git push

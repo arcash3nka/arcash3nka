@@ -1,41 +1,33 @@
-<!-- made by build/build.py from content.json -->
+<!-- Собрано автоматически. Правь content.json, а не этот файл. Инструкция: DEVELOPMENT.md -->
 
-<p align="center">
-<a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt=".arc. Understand first. Then write."></picture></a>
+<p>
+<a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp"><img src="assets/hero-light.webp" width="100%" alt=".arc. Understand first. Then write. Open the site"></picture></a>
 </p>
 
-<p align="center">
-<a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-dark.svg"><img src="assets/button-light.svg" width="100%" alt="See my work"></picture></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-title-dark.webp"><img src="assets/projects-title-light.webp" width="100%" alt="Projects"></picture>
 </p>
 
-<p align="center">
-<a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: C++, ncurses, Python, Linux, Git"></picture></a>
+<p>
+<a href="https://github.com/arcash3nka/MERGEIT-MMO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-mergeit-mmo-dark.webp"><img src="assets/projects-mergeit-mmo-light.webp" width="33.3%" alt="MERGEIT-MMO. Turn-based strategy, C++17"></picture></a><a href="https://github.com/arcash3nka/WAVconverter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-wavconverter-dark.webp"><img src="assets/projects-wavconverter-light.webp" width="33.3%" alt="WAVconverter. Any file to sound and back"></picture></a><a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-arc-fm-dark.webp"><img src="assets/projects-arc-fm-light.webp" width="33.3%" alt="arc-fm. Terminal file manager"></picture></a>
 </p>
 
-<!-- <p align="center">
-<a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/project-1.svg" width="100%" alt="Mergeit MMORPG"></a>
-</p> -->
-
-<!-- <p align="center">
-<a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/project-2.svg" width="50%" alt="Project two"></a><a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/project-3.svg" width="50%" alt="Project three"></a>
-</p> -->
-
-<p align="center">
-<a href="https://github.com/arcash3nka?tab=repositories"><img src="assets/all-projects.svg" width="100%" alt="All projects"></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-title-dark.webp"><img src="assets/stack-title-light.webp" width="100%" alt="Stack"></picture>
 </p>
 
-<p align="center">
-<a href="https://etu.ru/"><img src="assets/education.svg" width="100%" alt="ETU LETI, Information Systems and Technologies"></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.webp"><img src="assets/stack-light.webp" width="100%" alt="C++, ncurses, Binary, Python, Git, Linux"></picture>
 </p>
 
-<!-- <p align="center">
-<a href="https://arcash3nka.github.io/arc-home/"><img src="assets/certificate-1.svg" width="33.3%" alt="Certificate"></a><a href="https://arcash3nka.github.io/arc-home/"><img src="assets/certificate-2.svg" width="33.3%" alt="Certificate"></a><a href="https://arcash3nka.github.io/arc-home/"><img src="assets/certificate-3.svg" width="33.3%" alt="Certificate"></a>
+<p>
+<a href="https://github.com/arcash3nka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.webp"><img src="assets/activity-light.webp" width="100%" alt="45 contributions in a year. it takes time to accelerate"></picture></a>
 </p>
 
-<p align="center">
-<a href="CERTIFICATES.md"><img src="assets/all-certificates.svg" width="100%" alt="All certificates"></a>
-</p> -->
+<p>
+<a href="https://etu.ru/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.webp"><img src="assets/education-light.webp" width="100%" alt="ETU LETI, semester 3 of 8. Information Systems and Technologies"></picture></a>
+</p>
 
-<p align="center">
-<a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-dark.svg"><img src="assets/button-light.svg" width="100%" alt="See my work"></picture></a>
+<p>
+<a href="https://t.me/arcash3nka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-1-dark.webp"><img src="assets/link-1-light.webp" width="50%" alt="Telegram"></picture></a><a href="https://github.com/arcash3nka?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-2-dark.webp"><img src="assets/link-2-light.webp" width="50%" alt="All repositories"></picture></a>
 </p>
