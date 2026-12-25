@@ -8,7 +8,7 @@
 
   "projects": [
     { "id": "mergeit-mmo", "title": "MERGEIT-MMO", "line": "Turn-based strategy, C++17", "url": "https://github.com/arcash3nka/MERGEIT-MMO", "scene": "mmo" },
-    { "id": "wavconverter", "title": "WAVconverter", "line": "Any file to sound and back", "url": "https://github.com/arcash3nka/WAVconverter", "scene": "wav" },
+    { "id": "idkmath", "title": "idkMath", "line": "Lecture notes you can play", "url": "https://arcash3nka.github.io/idkmath/", "scene": "idkmath" },
     { "id": "arc-fm", "title": "arc-fm", "line": "Terminal file manager", "url": "https://arcash3nka.github.io/arc-home/", "scene": "terminal" }
   ],
 
