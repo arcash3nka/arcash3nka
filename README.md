@@ -9,7 +9,7 @@
 </p>
 
 <p>
-<a href="https://github.com/arcash3nka/MERGEIT-MMO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-mergeit-mmo-dark.webp"><img src="assets/projects-mergeit-mmo-light.webp" width="33.3%" alt="MERGEIT-MMO. Turn-based strategy, C++17"></picture></a><a href="https://arcash3nka.github.io/idkmath/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-idkmath-dark.webp"><img src="assets/projects-idkmath-light.webp" width="33.3%" alt="idkMath. Lecture notes you can play"></picture></a><a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-arc-fm-dark.webp"><img src="assets/projects-arc-fm-light.webp" width="33.3%" alt="arc-fm. Terminal file manager"></picture></a>
+<a href="https://github.com/arcash3nka/MERGEIT-MMO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-mergeit-mmo-dark.webp"><img src="assets/projects-mergeit-mmo-light.webp" width="33.3%" alt="MERGEIT-MMO. Turn-based strategy, C++17"></picture></a><a href="https://github.com/arcash3nka/idkmath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-idkmath-dark.webp"><img src="assets/projects-idkmath-light.webp" width="33.3%" alt="idkMath. Lecture notes you can play"></picture></a><a href="https://arcash3nka.github.io/arc-home/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-arc-fm-dark.webp"><img src="assets/projects-arc-fm-light.webp" width="33.3%" alt="arc-fm. Terminal file manager"></picture></a>
 </p>
 
 <p>
